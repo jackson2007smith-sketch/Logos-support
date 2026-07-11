@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Official support page for Logos, a reading, reflection, and progress app for modern thinkers."
+    />
+    <meta name="theme-color" content="#f7f3e8" />
+    <title>Logos Support</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --background: #f7f3e8;
+        --surface: #fff9ee;
+        --surface-muted: #e8dfc6;
+        --ink: #232722;
+        --muted: #5f6e55;
+        --line: #d7c58f;
+        --primary: #6a7a5e;
+        --gold: #c9a24e;
+        --gold-soft: #efe2bd;
+        --brown: #8c744d;
+        --max-width: 860px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        background: var(--background);
+      }
+
+      body {
+        min-width: 320px;
+        margin: 0;
+        background: var(--background);
+        color: var(--ink);
+        font-family: Arial, "Helvetica Neue", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      a {
+        color: var(--primary);
+        text-underline-offset: 3px;
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: var(--ink);
+      }
+
+      header,
+      main,
+      footer {
+        width: min(calc(100% - 40px), var(--max-width));
+        margin-inline: auto;
+      }
+
+      header {
+        padding: 64px 0 34px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--primary);
+        font-size: 14px;
+      }
+
+      .mark {
+        display: grid;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        border: 1px solid var(--gold);
+        border-radius: 8px;
+        background: var(--primary);
+        color: var(--background);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 24px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        letter-spacing: 0;
+      }
+
+      h1 {
+        max-width: 680px;
+        margin-top: 34px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2.6rem, 8vw, 4.8rem);
+        font-weight: 400;
+        line-height: 1.04;
+      }
+
+      .lede {
+        max-width: 680px;
+        margin: 22px 0 0;
+        color: var(--muted);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 21px;
+        line-height: 1.5;
+      }
+
+      .support-card {
+        margin: 34px 0 0;
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+      }
+
+      .support-card p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .support-card strong {
+        color: var(--ink);
+      }
+
+      .contact-link {
+        display: inline-flex;
+        min-height: 48px;
+        align-items: center;
+        justify-content: center;
+        margin-top: 18px;
+        padding: 0 18px;
+        border: 1px solid var(--primary);
+        border-radius: 8px;
+        background: var(--primary);
+        color: var(--background);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .contact-link:hover,
+      .contact-link:focus-visible {
+        color: var(--background);
+        background: var(--ink);
+      }
+
+      main {
+        padding-bottom: 24px;
+      }
+
+      section {
+        padding: 30px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      h2 {
+        margin-bottom: 14px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 28px;
+        font-weight: 400;
+        line-height: 1.25;
+      }
+
+      h3 {
+        margin: 22px 0 8px;
+        color: var(--ink);
+        font-size: 17px;
+        font-weight: 600;
+      }
+
+      p {
+        margin: 0 0 14px;
+        color: var(--muted);
+      }
+
+      ul,
+      ol {
+        margin: 0;
+        padding-left: 22px;
+        color: var(--muted);
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .panel {
+        min-width: 0;
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+      }
+
+      .panel h3 {
+        margin-top: 0;
+      }
+
+      .notice {
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--gold-soft);
+      }
+
+      .notice p:last-child,
+      .panel p:last-child {
+        margin-bottom: 0;
+      }
+
+      footer {
+        padding: 28px 0 52px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      footer p {
+        margin: 0;
+      }
+
+      @media (max-width: 680px) {
+        header,
+        main,
+        footer {
+          width: min(calc(100% - 32px), var(--max-width));
+        }
+
+        header {
+          padding-top: 44px;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-link {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand" aria-label="Logos app support">
+        <span class="mark" aria-hidden="true">L</span>
+        <span>Logos</span>
+      </div>
+      <h1>Support for Logos</h1>
+      <p class="lede">
+        Logos is a reading, reflection, and progress app for modern thinkers. This page is
+        the official public support page for the Logos mobile app.
+      </p>
+
+      <div class="support-card">
+        <p>
+          <strong>Need help from a human?</strong> Email Logos support and include your device,
+          app version if known, and a short description of the issue.
+        </p>
+        <a class="contact-link" href="mailto:Logosreadingapp@gmail.com">
+          Email Logos Support
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <p>
+          For account, login, reading timer, library, progress, privacy, or general support
+          questions, contact:
+        </p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:Logosreadingapp@gmail.com">Logosreadingapp@gmail.com</a>
+        </p>
+        <p>
+          Support requests are reviewed by a human. Response times may vary, but the goal is
+          to respond as soon as reasonably possible.
+        </p>
+      </section>
+
+      <section aria-labelledby="supported-app">
+        <h2 id="supported-app">Supported App</h2>
+        <div class="grid">
+          <div class="panel">
+            <h3>App name</h3>
+            <p>Logos</p>
+          </div>
+          <div class="panel">
+            <h3>App description</h3>
+            <p>
+              Logos helps users track reading sessions, save passages and reflections,
+              bookmark pages, and view XP-based reading progress.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="common-help">
+        <h2 id="common-help">Common Help Topics</h2>
+
+        <h3>Login or account access</h3>
+        <ul>
+          <li>Confirm that your email and password are entered correctly.</li>
+          <li>If you recently created an account, check your inbox for a confirmation email.</li>
+          <li>Check spam, junk, or promotions folders if the confirmation email is missing.</li>
+          <li>Contact support if you cannot access your account after trying these steps.</li>
+        </ul>
+
+        <h3>Reading timer issues</h3>
+        <ul>
+          <li>Make sure you selected a book from your library before starting a session.</li>
+          <li>Sessions shorter than one minute may not be saved as valid reading sessions.</li>
+          <li>If the timer view looks wrong, close and reopen the app, then try again.</li>
+        </ul>
+
+        <h3>Library, passages, and insights</h3>
+        <ul>
+          <li>Books can be added in the Library section.</li>
+          <li>Insights can include a passage, reflection, and page number.</li>
+          <li>Removing a book may also remove insights connected to that book.</li>
+        </ul>
+
+        <h3>Progress and XP</h3>
+        <ul>
+          <li>Reading time and saved insights contribute to your progress.</li>
+          <li>XP totals may update after the app refreshes or reconnects to the network.</li>
+          <li>If progress looks incorrect, contact support with the date and action affected.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="report-bug">
+        <h2 id="report-bug">Report a Bug</h2>
+        <p>
+          When reporting a bug, please include:
+        </p>
+        <ol>
+          <li>The device you are using, such as iPhone or iPad.</li>
+          <li>The screen where the problem happened.</li>
+          <li>What you expected to happen.</li>
+          <li>What actually happened.</li>
+          <li>A screenshot if it helps explain the issue.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="privacy">
+        <h2 id="privacy">Privacy</h2>
+        <p>
+          Logos has a public privacy policy explaining what data is collected and how it is
+          used.
+        </p>
+        <p>
+          <a href="https://jackson2007smith-sketch.github.io/Logos-privacy/">
+            View the Logos Privacy Policy
+          </a>
+        </p>
+      </section>
+
+      <section aria-labelledby="availability">
+        <h2 id="availability">Page Availability</h2>
+        <div class="notice">
+          <p>
+            This support page is intended to remain publicly available while Logos is live.
+            It does not require authentication, payment, or account access.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Last updated July 11, 2026. Logos support: <a href="mailto:Logosreadingapp@gmail.com">Logosreadingapp@gmail.com</a></p>
+    </footer>
+  </body>
+</html>
